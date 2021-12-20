@@ -1,5 +1,12 @@
-Aplikacija za biblioteku
+# Aplikacija za biblioteku
+
 
 Primarna svrha aplikacije je pomoć bibliotekaru za upravljanje "knjižnih" transakcija u biblioteci. Činjenica je da se u većini gradskih i školskih biblioteka koriste papirne kartice koje se popunjavaju prilikom svake primopredaje knjige. Zbog toga, aplikacija treba da "simulira" primopredaju knjiga u nekoj biblioteci.
-Kao back-end projekta, biti će kreirana baza podataka koja će sadržavati sve matične podatke (knjige, autori, korisnici itd...) kao i sve transakcije (kod koga se nalazi trenutno knjiga i sl.). 
-U GUI dijelu aplikacije, korisniku (bibliotekaru) će biti omogućeno dodavanje novih korisnika, ispisi zaduženja, pretraga knjiga po svim parametrima (naziv, autor i sl.), izdavanje i primanje knjiga, dodavanje novih knjiga (po potrebi dodavanje novih autora) i pretraga korisnika po imenu kao i ispis njihovih zaduženja. 
+
+***
+
+Kao back-end projekta, biti će kreirana baza podataka koja će sadržavati sve matične podatke (knjige, autori, korisnici itd...) kao i sve transakcije (kod koga se nalazi trenutno knjiga i sl.).
+
+
+U GUI dijelu aplikacije, kao prvi prozor pojaviti će se login/register, gdje će biti moguće registrovati novi akaunt i odraditi login na već postojeći kao korisnik. Biti će kreiran jedan administratorski account koji će imati privilegije administratora tj. bibliotekara (moći će upravljati bazom, vršiti transakciju knjiga, ispis zaduženja, pretraga knjiga po svim parametrima, izdavanje i primanje knjiga, dodavanje novih knjiga, prikaz naručenih knjiga i sl.). 
+Korisniku će biti omogućen prikaz njegovih zaduženja, lista dostupnih knjiga kao i mogućnost da "naruči" knjigu (ova opcija će zapravo informisati bibliotekara da korisniku pripremi knjigu koju želi podići - slična stvar kao sa dokumentima na zamgeru). 
